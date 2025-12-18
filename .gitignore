@@ -1,0 +1,91 @@
+# Environment variables and secrets
+.env
+*.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Models and embeddings (too large for git)
+models/
+embeddings/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Vector database
+vector_db/
+*.sqlite3
+*.db
+
+# Processed data (can be regenerated)
+processed_data.json
+outputs/
+*.json.bak
+
+# Dataset (too large, users should download separately)
+Dataset/
+*.json.gz
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# PyTorch
+*.pth.tar
+
+# ChromaDB
+chroma.sqlite3
+
