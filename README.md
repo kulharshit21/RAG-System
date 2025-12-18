@@ -62,13 +62,19 @@ Download the arXiv metadata snapshot:
 
 ### Step 1: Download Models
 
+**⚠️ IMPORTANT: Models are NOT included in this repository due to size (~8GB).**
+
+You need to download them locally:
+
 ```bash
 python src/download_models.py
 ```
 
 This will download:
-- Mistral 7B Instruct v0.3 (~7-8GB, 15-25 minutes)
-- Sentence-BERT embedding model (~90MB)
+- **Mistral 7B Instruct v0.3** (~7-8GB, 15-25 minutes) → Saved to `models/`
+- **Sentence-BERT embedding model** (~90MB) → Saved to `embeddings/`
+
+**Note:** Models are automatically cached in `models/` and `embeddings/` folders after first download. These folders are gitignored and won't be pushed to GitHub.
 
 ### Step 2: Process Papers
 
